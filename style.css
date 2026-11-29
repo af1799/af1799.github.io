@@ -317,3 +317,9 @@ ul {
   .left-page-corner  { float: left;  left: auto; margin-left: -3px; }
   .right-page-corner { float: right; left: auto; margin-right: -3px; }
 }
+
+/* Pen image is nearly square, so limit by width and height together */
+.journal-image.pen img {
+  max-height: calc(22 * var(--u));
+  max-width: calc(22 * var(--u));
+}
